@@ -20,3 +20,9 @@ Work in progress.
 - Normal model: accuracy 0.804, precision 0.648, recall 0.575
 - Balanced model (class_weight="balanced"): accuracy 0.726, precision 0.491, recall 0.797
 - Recall matters more in churn, because missing a customer who leaves costs more than a false alarm.
+
+## Decision Tree and Random Forest
+- Decision Tree (balanced): accuracy 0.706, precision 0.469, recall 0.783
+- Random Forest (balanced, 200 trees): accuracy 0.768, precision 0.555, recall 0.652
+- Top features: TotalCharges, tenure, MonthlyCharges, Contract_Two year, InternetService_Fiber optic, PaymentMethod_Electronic check
+- Logistic Regression balanced still has the best recall (0.797).
