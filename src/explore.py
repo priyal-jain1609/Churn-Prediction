@@ -14,3 +14,11 @@ print(df.describe())
 print(df["TotalCharges"].dtype)
 df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
 print(df["TotalCharges"].isnull().sum())
+
+df["Churn_num"] = (df["Churn"] == "Yes").astype(int)
+print(df.groupby("Contract")["Churn_num"].mean())
+print(df.groupby("InternetService")["Churn_num"].mean())
+print(df.groupby("PaymentMethod")["Churn_num"].mean())
+
+print(df.groupby("Churn")[["tenure", "MonthlyCharges"]].mean())
+print(df[["tenure", "MonthlyCharges", "TotalCharges", "Churn_num"]].corr())
