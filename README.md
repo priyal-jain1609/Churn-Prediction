@@ -26,3 +26,9 @@ Work in progress.
 - Random Forest (balanced, 200 trees): accuracy 0.768, precision 0.555, recall 0.652
 - Top features: TotalCharges, tenure, MonthlyCharges, Contract_Two year, InternetService_Fiber optic, PaymentMethod_Electronic check
 - Logistic Regression balanced still has the best recall (0.797).
+
+## Tuning with GridSearchCV
+- Searched n_estimators, max_depth and min_samples_leaf with cv=5, scoring by recall.
+- Best settings: max_depth=5, min_samples_leaf=1, n_estimators=100
+- Tuned Random Forest: accuracy 0.724, precision 0.488, recall 0.824
+- This is the final model, because it has the best recall and misses only 66 churners.
