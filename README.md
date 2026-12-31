@@ -15,3 +15,8 @@ Work in progress.
 - Electronic check payment: 45.3% churn, the highest.
 - Customers who churn have lower tenure (18 months average) and higher monthly charges (74.44 average).
 - TotalCharges was stored as text with 11 blank values.
+
+## First model: Logistic Regression
+- Normal model: accuracy 0.804, precision 0.648, recall 0.575
+- Balanced model (class_weight="balanced"): accuracy 0.726, precision 0.491, recall 0.797
+- Recall matters more in churn, because missing a customer who leaves costs more than a false alarm.
